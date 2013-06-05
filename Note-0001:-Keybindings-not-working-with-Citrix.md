@@ -5,7 +5,7 @@ none
 ## Reason and Prerequisites
 IDMacs is running on a remote Windows machine which you access via Citrix Receiver (formerly known as ICA Client). Citrix Receiver by default uses some shortcut keys that conflict with IDMacs keybindings.
 ## Solution
-The solution suggested here will disable all Citrix shortcut keys globally for your Windows client machine, i.e. for any Citrix published application that you access from there. 
+The solution suggested here will disable all Citrix shortcut keys globally for your Windows client machine, i.e. for any Citrix published application that you access from there. Please refer to [Citrix Knowledge Base Article 14753](http://support.citrix.com/article/CTX14753), specifically to the INI file reference for Citrix Receiver linked from there, to explore other options.
 
 On the Windows client machine from which you access the remote environment via Citrix, edit the APPSRV.INI initialization file for Citrix Receiver with a text editor. Note that there will typically be several instances of this file on any client machine. The file instance you'll need to edit for these settings to take effect is the APPSRV.INI at the user profile level. On a client machine running Windows 7, the location of this file is
 
