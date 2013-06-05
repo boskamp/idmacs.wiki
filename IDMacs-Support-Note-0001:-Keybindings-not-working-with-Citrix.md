@@ -1,10 +1,10 @@
-# Symptom
+## Symptom
 IDMacs keybindings, such as Ctrl+F2 to perform a syntax check, don't work as expected. Instead of triggering the syntax check, the key combination triggers an MS Windows operation such as opening the start menu.
-# Additional Keywords
+## Additional Keywords
 none
-# Reason and Prerequisites
+## Reason and Prerequisites
 IDMacs is running on a remote Windows machine which you access via Citrix Receiver (formerly known as ICA Client). Citrix Receiver by default uses some shortcut keys that conflict with IDMacs keybindings.
-# Solution
+## Solution
 The solution suggested here will disable all Citrix shortcut keys globally for your Windows client machine, i.e. for any Citrix published application that you access from there. 
 
 On the Windows client machine from which you access the remote environment via Citrix, edit the APPSRV.INI initialization file for Citrix Receiver with a text editor. Note that there will typically be several instances of this file on any client machine. The file instance you'll need to edit for these settings to take effect is the APPSRV.INI at the user profile level. On a client machine running Windows 7, the location of this file is
